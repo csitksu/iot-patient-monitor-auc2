@@ -1,0 +1,25 @@
+# Secrets (NEVER commit Wi-Fi / MQTT credentials)
+firmware/**/config.h
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Arduino build artifacts
+build/
+*.hex
+*.elf
+*.bin
+
+# Logs
+server/logs/*.csv
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+sil/libs/
